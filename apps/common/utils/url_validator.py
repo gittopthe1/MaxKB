@@ -6,6 +6,7 @@
 @date：2025/7/27
 @desc: Shared URL validation utilities to prevent SSRF (CWE-918)
 """
+
 from urllib.parse import urlparse
 
 # Allowlist for template/tool/knowledge download asset URLs
